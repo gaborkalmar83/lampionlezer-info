@@ -1,0 +1,17 @@
+@font-face { font-family: Grandstander; src: url(grandstander.ttf); font-weight: 700; font-display: swap }
+@font-face { font-family: Andika; src: url(andika.ttf); font-display: swap }
+:root { --night: #123238; --deep: #0b2328; --lantern: #ffc65c; --cream: #fbf3e2; --tomato: #d9502b; --ink: #17302f; --mist: #c5d8d6 }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--night) url(night.webp); color: var(--cream); font: 18px/1.65 Andika, Verdana, sans-serif }
+main { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px }
+h1, h2, h3 { font-family: Grandstander, "Trebuchet MS", sans-serif; line-height: 1.15; margin: 1.6em 0 .4em }
+h1 { font-size: clamp(34px, 7vw, 54px); margin-top: .6em; color: var(--lantern) }
+h2 { font-size: 27px } h3 { font-size: 20px }
+a { color: var(--lantern) }
+.stage { display: block; width: 100%; height: auto; box-shadow: 0 14px 30px rgba(0, 0, 0, .5) }
+.rope { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 14px; margin: 28px 0; padding: 0 }
+.rope img { width: 100%; height: auto; background: var(--cream); padding: 5px; box-shadow: 0 5px 10px rgba(0, 0, 0, .45) }
+.rope img:nth-child(odd) { transform: rotate(-1.4deg) } .rope img:nth-child(even) { transform: rotate(1.1deg) }
+.sheet { background: var(--cream) url(paper.webp); background-blend-mode: multiply; color: var(--ink); padding: 22px 26px; margin: 26px 0; clip-path: polygon(0 6px, 22% 0, 61% 5px, 100% 1px, 99.4% 48%, 100% 99%, 70% 100%, 34% 99.2%, 1% 100%, .5% 40%) }
+.sheet a { color: #8a2f12 } .sheet h2:first-child { margin-top: .2em }
+footer { margin-top: 50px; color: var(--mist) }
